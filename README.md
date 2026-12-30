@@ -18,6 +18,9 @@ Ideally you also go and download my OSCP toolkit and windows exploit suggester. 
 
 No server, no dependencies, no internet required. This works fully offline during the exam.
 
+OR
+https://struttonpigeon.github.io/oscp-decision-tree/ 
+
 ### Features
 
 - Copy buttons on every code block
